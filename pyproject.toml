@@ -13,7 +13,7 @@ classifiers = [
 dependencies=[
     "scipy>=1.16.2,<2.0",
     "scikit-learn>=1.9.1,<2.0",
-    "rdflib~=7.5.0"
+    "rdflib~=7.6.0"
 ]
 
 [project.urls]
@@ -23,14 +23,14 @@ documentation = "https://stwfsapy-zbw.readthedocs.io"
 
 [dependency-groups]
 dev = [
-    "pytest~=9.0.3",
-    "pytest-mock~=3.15.0",
+    "pytest~=9.2.0",
+    "pytest-mock~=3.17.0",
     "black~=26.10.1",
-    "pre-commit~=4.5.0",
+    "pre-commit~=4.7.0",
 ]
 ci = [
-    "pytest-cov~=6.2.0",
-    "ruff~=0.14.0",
+    "pytest-cov~=7.1.0",
+    "ruff~=0.17.0",
     "safety~=3.8.0",
     "bandit~=1.9.0",
 ]
@@ -57,5 +57,5 @@ skips = ["B403", "B301"]
 exclude_dirs = ["stwfsapy/tests"]
 
 [build-system]
-requires = ["uv_build>=0.11.6,<0.12"]
+requires = ["uv_build>=0.13.2,<0.14"]
 build-backend = "uv_build"
